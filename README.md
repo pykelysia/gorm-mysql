@@ -9,8 +9,9 @@
 ```
 gorm-mysql
 ├─ base-opt
-│  ├─ asus    // 基础的增删改查
-│  └─ searchS // 高级查询
+│  ├─ asus           // 基础的增删改查
+│  ├─ searchS        // 高级查询
+│  └─ searchSpreload // 预加载查询，使用外键
 └─ README.md
 ```
 **注意**
